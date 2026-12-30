@@ -1,0 +1,27 @@
+breakout
+   accumulated     20  updates   80  F=0.86  quarter
+   accumulated     27  updates   80  F=0.91  falling 1x
+   accumulated     50  updates  200  F=0.77  quarter
+   accumulated     62  updates   80  F=0.76  falling 3x
+   accumulated     80  updates   80  F=0.69  constant
+   accumulated     80  updates  320  F=0.69  quarter
+   accumulated    122  updates  200  F=0.73  falling 3x
+   accumulated    142  updates  320  F=0.65  falling 3x
+   accumulated    200  updates  200  F=0.42  constant
+   accumulated    320  updates  320  F=0.28  constant
+   rank corr of F with accumulated rate -0.95, with training time -0.65
+lava
+   accumulated     27  updates   80  F=0.92  falling 1x
+   accumulated     62  updates   80  F=0.85  falling 3x
+   accumulated     80  updates   80  F=0.84  constant
+   accumulated    122  updates  200  F=0.67  falling 3x
+   accumulated    142  updates  320  F=0.58  falling 3x
+   accumulated    200  updates  200  F=0.58  constant
+   accumulated    320  updates  320  F=0.46  constant
+   rank corr of F with accumulated rate -1.00, with training time -0.87
+seaquest
+   accumulated     27  updates   80  F=0.91  falling 1x
+   accumulated     80  updates   80  F=0.92  constant
+   accumulated    200  updates  200  F=0.88  constant
+   accumulated    320  updates  320  F=0.74  constant
+   rank corr of F with accumulated rate -0.80, with training time -0.95

@@ -1,0 +1,9 @@
+snake simple      true F=0.5 gap=0 | training runs 120 | estimated gap 0.06 | false supports 0.00
+snake simple      true F=0.5 gap=0 | training runs 320 | estimated gap 0.02 | false supports 0.00
+snake simple      true F=0.5 gap=0 | training runs 640 | estimated gap 0.01 | false supports 0.00
+snake curved      true F=0.5 gap=0 | training runs 120 | estimated gap 0.17 | false supports 0.17
+snake curved      true F=0.5 gap=0 | training runs 320 | estimated gap 0.09 | false supports 0.00
+snake curved      true F=0.5 gap=0 | training runs 640 | estimated gap 0.07 | false supports 0.00
+snake complicated true F=0.5 gap=0 | training runs 120 | estimated gap 0.35 | false supports 0.74
+snake complicated true F=0.5 gap=0 | training runs 320 | estimated gap 0.25 | false supports 0.36
+snake complicated true F=0.5 gap=0 | training runs 640 | estimated gap 0.19 | false supports 0.19

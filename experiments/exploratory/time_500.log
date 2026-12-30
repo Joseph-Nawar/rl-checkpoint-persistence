@@ -1,0 +1,11 @@
+Breakout-MinAtar trunks 27.5 s; final sorted [5.1 5.2 6.6 6.7 6.7 6.8 6.8 7.  7.1 7.2 7.8 8.8]
++1 mean=  8.6 between_sd= 1.41 fixed= 0.89 corr_with_original_fate= 0.84 corr_with_score_at_t2= 0.79
++2 mean= 10.0 between_sd= 1.82 fixed= 0.72 corr_with_original_fate= 0.90 corr_with_score_at_t2= 0.71
++3 mean= 11.1 between_sd= 2.29 fixed= 0.64 corr_with_original_fate= 0.87 corr_with_score_at_t2= 0.86
++4 mean= 12.2 between_sd= 2.07 fixed= 0.54 corr_with_original_fate= 0.81 corr_with_score_at_t2= 0.69
++5 mean= 12.6 between_sd= 1.82 fixed= 0.47 corr_with_original_fate= 0.74 corr_with_score_at_t2= 0.51
++6 mean= 13.5 between_sd= 1.33 fixed= 0.21 corr_with_original_fate= 0.82 corr_with_score_at_t2= 0.50
++7 mean= 13.7 between_sd= 0.94 fixed= 0.14 corr_with_original_fate= 0.71 corr_with_score_at_t2= 0.53
++8 mean= 14.9 between_sd= 1.63 fixed= 0.27 corr_with_original_fate= 0.72 corr_with_score_at_t2= 0.55
++9 mean= 15.0 between_sd= 0.90 fixed= 0.09 corr_with_original_fate= 0.66 corr_with_score_at_t2= 0.43
++10 mean= 15.5 between_sd= 2.17 fixed= 0.39 corr_with_original_fate= 0.78 corr_with_score_at_t2= 0.65

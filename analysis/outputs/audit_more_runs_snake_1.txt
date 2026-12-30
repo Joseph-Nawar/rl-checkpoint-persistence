@@ -1,0 +1,5 @@
+snake logs runs  120 H=0.294 (sd 0.078) V=0.230
+snake logs runs  240 H=0.248 (sd 0.031) V=0.277
+snake logs runs  480 H=0.236 (sd 0.016) V=0.289
+snake logs runs  600 H=0.226 (sd 0.000) V=0.298
+   full set: model gp F=0.52 V=0.30 H=0.23 [ 0.12, 0.35] meets criteria False

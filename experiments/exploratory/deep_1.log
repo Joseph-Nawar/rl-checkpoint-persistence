@@ -1,0 +1,13 @@
+Breakout-MinAtar trunks 92.4 s; final sorted [ 5.4  5.5  5.6  5.7  5.8  5.9  5.9  6.1  6.2  6.3  6.3  6.3  6.4  6.4
+  6.4  6.4  6.5  6.5  6.6  6.8  7.3 10.2 12.3 14.2]
+T0=1 intact destined 23 (score now 4.1) mean= 9.62 se=0.71 P(>8)=0.62 n=24
+T0=1 intact destined 15 (score now 3.7) mean= 7.85 se=0.50 P(>8)=0.38 n=24
+T0=1 intact destined 18 (score now 4.7) mean= 8.45 se=0.27 P(>8)=0.67 n=24
+T0=1 intact ordinary (score now 4.4)    mean= 6.17 se=0.10 P(>8)=0.04 n=72
+T0=1 destined whole policy net + ordinary rest mean= 8.68 se=0.34 P(>8)=0.60 n=72
+T0=1 destined whole value net + ordinary rest mean= 6.05 se=0.09 P(>8)=0.03 n=72
+T0=1 destined both nets + ordinary rest mean= 8.64 se=0.30 P(>8)=0.60 n=72
+T0=1 destined policy layer 0 only       mean= 6.90 se=0.24 P(>8)=0.19 n=72
+T0=1 destined policy layer 1 only       mean= 6.36 se=0.13 P(>8)=0.08 n=72
+T0=1 destined policy layer 2 only       mean= 6.28 se=0.11 P(>8)=0.06 n=72
+T0=1 destined env state only            mean= 6.10 se=0.08 P(>8)=0.04 n=72

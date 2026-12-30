@@ -1,0 +1,5 @@
+snake returns runs  120 H=0.410 (sd 0.030) V=0.115
+snake returns runs  240 H=0.372 (sd 0.016) V=0.153
+snake returns runs  480 H=0.358 (sd 0.010) V=0.166
+snake returns runs  600 H=0.355 (sd 0.000) V=0.170
+   full set: model ridge F=0.52 V=0.17 H=0.35 [ 0.23, 0.51] meets criteria True

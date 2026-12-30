@@ -1,0 +1,13 @@
+##
+  seaquest
+  matched lower bound over 6 bootstrap seeds: [-0.0533 -0.0519 -0.0527 -0.0537 -0.053  -0.0522]  P(boot<=0)=0.9545
+  level 0.4 of the way (2.30): -0.043 [-0.074,-0.019]
+  level 0.6 of the way (2.95): -0.038 [-0.065,-0.013]
+  level 0.8 of the way (3.59): -0.037 [-0.065,-0.008]
+  level 0.9 of the way (3.92): -0.034 [-0.059,-0.005]
+  level 1.0 of the way (4.24): -0.025 [-0.051,0.005]
+  two copies only: [np.float64(-0.015), np.float64(-0.02), np.float64(-0.039)]
+  under equal true spread: mean estimate +0.0006, false positive rate 0.047 (nominal .025); P(estimate>=observed)=0.913
+  updates to reach matched level: full 320, quarter 227
+  full: observed slope 1.51; "ahead in time" predicts 0.44 (cubic), 0.68 (differences)
+  quarter: observed slope 1.26; "ahead in time" predicts 0.46 (cubic), 0.66 (differences)

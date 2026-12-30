@@ -1,0 +1,1 @@
+snake     linear  true F=0.50 H=0.00 | est F=0.49 H=0.05 | covers truth: H frozen 0.72, H with fitting 0.96, F 0.94 | rule supports: frozen 0.01, with fitting 0.00

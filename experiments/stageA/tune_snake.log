@@ -1,0 +1,8 @@
+Snake-v1 LR=0.0001 GR=1 | 33s | untrained 0.05 | score with exploration median 0.16 mean 0.17 at cap 0.481 | greedy median 0.03 at cap 0.979 | training by sixth [0.13 0.33 0.38 0.21 0.37 0.13]
+Snake-v1 LR=0.00025 GR=1 | 33s | untrained 0.05 | score with exploration median 0.20 mean 0.20 at cap 0.602 | greedy median 0.07 at cap 0.993 | training by sixth [0.43 0.19 0.39 0.46 0.48 0.32]
+Snake-v1 LR=0.0005 GR=1 | 33s | untrained 0.05 | score with exploration median 0.24 mean 0.24 at cap 0.636 | greedy median 0.07 at cap 0.990 | training by sixth [0.53 0.6  0.49 0.42 0.37 0.32]
+Snake-v1 LR=0.001 GR=1 | 33s | untrained 0.05 | score with exploration median 0.21 mean 0.22 at cap 0.379 | greedy median 0.08 at cap 0.997 | training by sixth [0.45 0.44 0.28 0.43 0.34 0.23]
+Snake-v1 LR=0.0001 GR=2 | 60s | untrained 0.05 | score with exploration median 0.18 mean 0.18 at cap 0.557 | greedy median 0.05 at cap 0.984 | training by sixth [0.29 0.28 0.2  0.39 0.33 0.33]
+Snake-v1 LR=0.00025 GR=2 | 60s | untrained 0.05 | score with exploration median 0.25 mean 0.27 at cap 0.606 | greedy median 0.09 at cap 0.990 | training by sixth [0.5  0.37 0.42 0.36 0.27 0.28]
+Snake-v1 LR=0.0005 GR=2 | 60s | untrained 0.05 | score with exploration median 0.30 mean 0.29 at cap 0.536 | greedy median 0.12 at cap 0.988 | training by sixth [0.54 0.21 0.52 0.38 0.51 0.32]
+Snake-v1 LR=0.001 GR=2 | 60s | untrained 0.05 | score with exploration median 0.33 mean 0.34 at cap 0.123 | greedy median 0.15 at cap 0.983 | training by sixth [0.44 0.44 0.57 0.55 0.39 0.33]

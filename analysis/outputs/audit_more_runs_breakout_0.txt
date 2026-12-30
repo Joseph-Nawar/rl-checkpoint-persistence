@@ -1,0 +1,5 @@
+breakout returns runs  120 H=0.499 (sd 0.028) V=0.408
+breakout returns runs  240 H=0.470 (sd 0.035) V=0.437
+breakout returns runs  480 H=0.463 (sd 0.014) V=0.444
+breakout returns runs  600 H=0.475 (sd 0.000) V=0.432
+   full set: model forest F=0.91 V=0.43 H=0.48 [ 0.29, 0.77] meets criteria True

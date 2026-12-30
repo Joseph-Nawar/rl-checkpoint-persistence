@@ -1,0 +1,1 @@
+breakout    returns F=0.91 H=0.52 parents only [ 0.37, 0.75] | fitting sd 0.082 vs parent sd 0.096 | both [ 0.32, 0.82] V [ 0.05, 0.61] | lower>0.10 True | F>.4 & V<F/2 holds in 0.79 / with fitting 0.73 | H by model mean:0.89 ridge:0.58 knn:0.58 forest:0.52 boost:0.52 gp:0.53 | half-sample picks {'gp': 20, 'boost': 7, 'knn': 10, 'forest': 8, 'ridge': 15}

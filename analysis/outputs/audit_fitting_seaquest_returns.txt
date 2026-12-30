@@ -1,0 +1,1 @@
+seaquest    returns F=0.91 H=0.66 parents only [ 0.38, 1.21] | fitting sd 0.145 vs parent sd 0.209 | both [ 0.30, 1.31] V [-0.43, 0.63] | lower>0.10 True | F>.4 & V<F/2 holds in 0.91 / with fitting 0.84 | H by model mean:0.91 ridge:0.53 knn:0.59 forest:0.66 boost:0.92 gp:0.56 | half-sample picks {'knn': 1, 'gp': 3, 'forest': 22, 'ridge': 13, 'boost': 21}

@@ -1,0 +1,6 @@
+breakout: median 10.03 (need 5.78) True | above untrained 16/16 True | still improving 4.46, lower bound 4.08 True | at cap 0.000 True | spread 1.05 vs eval error 0.57 False => DOES NOT QUALIFY | greedy median 11.55, at cap 0.000 | scores [ 8.31  9.38  9.47  9.48  9.66  9.88  9.88 10.   10.05 10.24 10.3  10.39
+ 10.39 11.8  11.98 12.38]
+snake: median 0.28 (need 1.08) False | above untrained 16/16 True | still improving -0.09, lower bound -0.14 False | at cap 0.202 False | spread 0.06 vs eval error 0.05 False => DOES NOT QUALIFY | greedy median 0.14, at cap 0.986 | scores [0.2  0.2  0.22 0.23 0.25 0.26 0.27 0.27 0.29 0.29 0.3  0.3  0.34 0.34
+ 0.38 0.39]
+seaquest: median 2.10 (need 1.15) True | above untrained 16/16 True | still improving 1.49, lower bound 1.15 True | at cap 0.000 True | spread 0.82 vs eval error 0.14 True => QUALIFIES | greedy median 2.30, at cap 0.000 | scores [1.2  1.23 1.4  1.43 1.82 1.84 2.02 2.07 2.13 2.37 2.5  2.71 2.74 3.06
+ 3.73 3.91]

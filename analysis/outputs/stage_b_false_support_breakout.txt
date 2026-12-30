@@ -1,0 +1,9 @@
+breakout simple      true F=0.9 gap=0 | training runs 120 | estimated gap 0.01 | false supports 0.00
+breakout simple      true F=0.9 gap=0 | training runs 320 | estimated gap 0.01 | false supports 0.00
+breakout simple      true F=0.9 gap=0 | training runs 640 | estimated gap 0.00 | false supports 0.00
+breakout curved      true F=0.9 gap=0 | training runs 120 | estimated gap 0.15 | false supports 0.00
+breakout curved      true F=0.9 gap=0 | training runs 320 | estimated gap 0.11 | false supports 0.00
+breakout curved      true F=0.9 gap=0 | training runs 640 | estimated gap 0.06 | false supports 0.00
+breakout complicated true F=0.9 gap=0 | training runs 120 | estimated gap 0.46 | false supports 0.47
+breakout complicated true F=0.9 gap=0 | training runs 320 | estimated gap 0.30 | false supports 0.12
+breakout complicated true F=0.9 gap=0 | training runs 640 | estimated gap 0.18 | false supports 0.03

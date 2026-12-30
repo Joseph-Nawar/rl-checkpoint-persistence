@@ -1,0 +1,1 @@
+seaquest  hard    true F=0.90 H=0.00 | est F=0.89 H=0.41 | covers truth: H frozen 0.00, H with fitting 0.12, F 0.93 | rule supports: frozen 0.36, with fitting 0.34

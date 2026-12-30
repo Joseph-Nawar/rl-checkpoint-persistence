@@ -1,0 +1,30 @@
+## pe_breakout_const.npz
+ 1x mean= 11.54 F= 0.69 [ 0.37, 0.82] parent_sd= 1.67 [ 0.91, 2.23] r_with_1x= 1.00 | bottom third at 1x ->   9.81, top third ->  13.31
+ 2x mean= 14.88 F= 0.42 [ 0.08, 0.66] parent_sd= 1.37 [ 0.51, 1.91] r_with_1x= 0.71 | bottom third at 1x ->  13.76, top third ->  16.01
+ 3x mean= 16.80 F= 0.28 [ 0.01, 0.54] parent_sd= 1.11 [ 0.17, 1.59] r_with_1x= 0.46 | bottom third at 1x ->  16.09, top third ->  17.24
+  ratio 3x/1x: F 0.41  sd 0.66
+## pe_breakout_low.npz
+ 1x mean= 11.41 F= 0.86 [ 0.65, 0.94] parent_sd= 1.88 [ 1.13, 2.46] r_with_1x= 1.00 | bottom third at 1x ->   9.55, top third ->  13.37
+ 2x mean= 14.10 F= 0.77 [ 0.63, 0.86] parent_sd= 2.17 [ 1.51, 2.64] r_with_1x= 0.80 | bottom third at 1x ->  11.91, top third ->  15.63
+ 3x mean= 15.49 F= 0.69 [ 0.49, 0.83] parent_sd= 2.17 [ 1.56, 2.61] r_with_1x= 0.63 | bottom third at 1x ->  13.86, top third ->  16.34
+  ratio 3x/1x: F 0.81  sd 1.15
+## pe_breakout_decay.npz
+ 1x mean= 11.01 F= 0.76 [ 0.57, 0.85] parent_sd= 2.41 [ 1.71, 2.87] r_with_1x= 1.00 | bottom third at 1x ->   8.03, top third ->  13.67
+ 2x mean= 15.02 F= 0.73 [ 0.56, 0.83] parent_sd= 3.16 [ 2.18, 3.86] r_with_1x= 0.88 | bottom third at 1x ->  11.69, top third ->  18.19
+ 3x mean= 18.20 F= 0.65 [ 0.50, 0.75] parent_sd= 3.76 [ 2.71, 4.57] r_with_1x= 0.87 | bottom third at 1x ->  14.21, top third ->  22.28
+  ratio 3x/1x: F 0.86  sd 1.56
+## pe_lava_const.npz
+ 1x mean=  0.52 F= 0.84 [ 0.67, 0.95] parent_sd= 0.43 [ 0.36, 0.46] r_with_1x= 1.00 | bottom third at 1x ->   0.03, top third ->   0.99
+ 2x mean=  0.72 F= 0.58 [ 0.31, 0.79] parent_sd= 0.32 [ 0.20, 0.39] r_with_1x= 0.84 | bottom third at 1x ->   0.33, top third ->   0.99
+ 3x mean=  0.84 F= 0.46 [ 0.10, 0.76] parent_sd= 0.23 [ 0.08, 0.33] r_with_1x= 0.65 | bottom third at 1x ->   0.62, top third ->   0.99
+  ratio 3x/1x: F 0.55  sd 0.53
+## pe_lava_decay.npz
+ 1x mean=  0.51 F= 0.85 [ 0.69, 0.96] parent_sd= 0.45 [ 0.38, 0.48] r_with_1x= 1.00 | bottom third at 1x ->   0.01, top third ->   1.00
+ 2x mean=  0.63 F= 0.67 [ 0.45, 0.86] parent_sd= 0.39 [ 0.30, 0.44] r_with_1x= 0.96 | bottom third at 1x ->   0.13, top third ->   1.00
+ 3x mean=  0.70 F= 0.58 [ 0.34, 0.76] parent_sd= 0.33 [ 0.22, 0.40] r_with_1x= 0.88 | bottom third at 1x ->   0.32, top third ->   1.00
+  ratio 3x/1x: F 0.68  sd 0.75
+## pe_seaquest_const.npz
+ 1x mean=  2.08 F= 0.92 [ 0.82, 0.96] parent_sd= 0.89 [ 0.54, 1.10] r_with_1x= 1.00 | bottom third at 1x ->   1.34, top third ->   3.16
+ 2x mean=  3.53 F= 0.88 [ 0.73, 0.95] parent_sd= 1.36 [ 1.02, 1.57] r_with_1x= 0.91 | bottom third at 1x ->   2.23, top third ->   5.27
+ 3x mean=  4.48 F= 0.74 [ 0.52, 0.87] parent_sd= 1.33 [ 0.99, 1.55] r_with_1x= 0.82 | bottom third at 1x ->   3.15, top third ->   6.10
+  ratio 3x/1x: F 0.8  sd 1.49

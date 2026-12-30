@@ -1,0 +1,1 @@
+dq_breakout returns F=0.38 H=0.30 parents only [ 0.13, 0.47] | fitting sd 0.101 vs parent sd 0.088 | both [ 0.07, 0.60] V [-0.20, 0.24] | lower>0.10 False | F>.4 & V<F/2 holds in 0.39 / with fitting 0.37 | H by model mean:0.39 ridge:0.30 knn:0.47 forest:0.30 boost:0.40 gp:0.39 | half-sample picks {'mean': 29, 'gp': 8, 'forest': 4, 'knn': 5, 'boost': 3, 'ridge': 11}

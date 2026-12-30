@@ -1,0 +1,8 @@
+minatar-breakout LR=0.0001 GR=1 | 20s | untrained 0.37 | score with exploration median 3.30 mean 3.35 at cap 0.000 | greedy median 3.56 at cap 0.000 | training by sixth [2.31 2.79 2.91 3.01 3.44 3.48]
+minatar-breakout LR=0.00025 GR=1 | 20s | untrained 0.37 | score with exploration median 5.18 mean 5.08 at cap 0.000 | greedy median 5.36 at cap 0.000 | training by sixth [2.25 3.24 4.01 4.58 4.71 5.  ]
+minatar-breakout LR=0.0005 GR=1 | 20s | untrained 0.37 | score with exploration median 7.13 mean 6.74 at cap 0.000 | greedy median 7.50 at cap 0.000 | training by sixth [2.92 4.7  5.94 6.45 6.66 7.  ]
+minatar-breakout LR=0.001 GR=1 | 20s | untrained 0.37 | score with exploration median 7.98 mean 8.22 at cap 0.000 | greedy median 9.41 at cap 0.000 | training by sixth [3.92 5.93 6.82 7.77 8.13 8.82]
+minatar-breakout LR=0.0001 GR=2 | 49s | untrained 0.37 | score with exploration median 4.02 mean 3.80 at cap 0.000 | greedy median 4.25 at cap 0.000 | training by sixth [2.25 2.97 3.28 3.44 3.76 3.81]
+minatar-breakout LR=0.00025 GR=2 | 60s | untrained 0.37 | score with exploration median 6.90 mean 6.74 at cap 0.000 | greedy median 7.24 at cap 0.000 | training by sixth [3.08 4.01 5.41 6.13 6.21 6.71]
+minatar-breakout LR=0.0005 GR=2 | 61s | untrained 0.37 | score with exploration median 8.39 mean 8.54 at cap 0.000 | greedy median 9.75 at cap 0.000 | training by sixth [4.25 6.41 7.02 8.17 8.19 8.47]
+minatar-breakout LR=0.001 GR=2 | 41s | untrained 0.37 | score with exploration median 10.14 mean 10.16 at cap 0.000 | greedy median 10.95 at cap 0.000 | training by sixth [ 4.63  6.49  7.53  8.59  9.38 10.53]

@@ -1,0 +1,5 @@
+drop None log-scale p abs/prop ['3.9e-06', '0.00048']
+drop breakout log-scale p abs/prop ['0.00034', '0.0045']
+drop seaquest log-scale p abs/prop ['1.8e-06', '0.0022']
+drop space log-scale p abs/prop ['9.1e-07', '0.00066']
+drop snake log-scale p abs/prop ['0.0088', '0.0047']

@@ -1,0 +1,4 @@
+same parents confirmed
+1x full rate F=0.69 sd=1.67 mean=11.5 | quarter rate F=0.86 sd=1.88 mean=11.4 | dF 0.17 [-0.01, 0.43] dsd 0.21 [-0.27, 0.68] | same parents' fates correlate 0.84
+2x full rate F=0.42 sd=1.37 mean=14.9 | quarter rate F=0.77 sd=2.17 mean=14.1 | dF 0.34 [ 0.06, 0.71] dsd 0.80 [ 0.21, 1.56] | same parents' fates correlate 0.69
+3x full rate F=0.28 sd=1.11 mean=16.8 | quarter rate F=0.69 sd=2.17 mean=15.5 | dF 0.41 [ 0.12, 0.68] dsd 1.06 [ 0.37, 1.92] | same parents' fates correlate 0.52

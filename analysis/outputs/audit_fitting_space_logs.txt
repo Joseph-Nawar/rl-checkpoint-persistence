@@ -1,0 +1,1 @@
+space       logs F=0.92 H=0.57 parents only [ 0.45, 0.77] | fitting sd 0.084 vs parent sd 0.082 | both [ 0.39, 0.83] V [ 0.08, 0.53] | lower>0.10 True | F>.4 & V<F/2 holds in 0.97 / with fitting 0.88 | H by model mean:0.95 ridge:0.55 knn:0.74 forest:0.59 boost:0.57 gp:0.59 | half-sample picks {'knn': 4, 'ridge': 22, 'forest': 13, 'gp': 8, 'boost': 13}

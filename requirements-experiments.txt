@@ -1,0 +1,11 @@
+# Python 3.12. Only needed to train agents again. Direct dependencies, at the versions used in the study.
+jax==0.12.2
+jaxlib==0.12.2
+pgx==2.6.0
+jumanji==1.1.2
+navix==4.0.0
+gymnax==0.0.9
+craftax==1.7.0      # screening only
+numpy==2.6.0
+scipy==1.18.1
+# For every transitive version, see environment-experiments-full.txt

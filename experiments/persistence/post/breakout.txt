@@ -1,0 +1,13 @@
+##
+  breakout
+  matched lower bound over 6 bootstrap seeds: [0.0615 0.0592 0.0581 0.0599 0.0608 0.0591]  P(boot<=0)=0.0000
+  level 0.4 of the way (10.17): 0.042 [0.010,0.071]
+  level 0.6 of the way (11.76): 0.083 [0.050,0.120]
+  level 0.8 of the way (13.35): 0.098 [0.061,0.136]
+  level 0.9 of the way (14.14): 0.094 [0.057,0.136]
+  level 1.0 of the way (14.93): 0.100 [0.057,0.139]
+  two copies only: [np.float64(0.109), np.float64(0.083), np.float64(0.107)]
+  under equal true spread: mean estimate -0.0002, false positive rate 0.023 (nominal .025); P(estimate>=observed)=0.000
+  updates to reach matched level: full 223, quarter 320
+  full: observed slope 0.52; "ahead in time" predicts 0.39 (cubic), 0.52 (differences)
+  quarter: observed slope 1.20; "ahead in time" predicts 0.58 (cubic), 0.55 (differences)

@@ -1,0 +1,5 @@
+actor weights done
+actor weights+Adam done
+actor Adam only done
+critic weights+Adam done
+game state only done

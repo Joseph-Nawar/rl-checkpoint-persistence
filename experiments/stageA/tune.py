@@ -1,0 +1,3 @@
+import sys,time,json; from dqn3 import *
+out,sd,n=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]); t0=time.time(); S0=vinit(keys(sd,1,n=n)); r=score(S0,keys(sd,2,n=n)); S,l=advance(S0,12); e=score(S,keys(sd,3,n=n)); g=score(S,keys(sd,4,n=n),0.); np.savez(out,L=l,rand=r,eps=e,greedy=g)
+print(f"{TASK} LR={LRD} GR={GR} | {time.time()-t0:.0f}s | untrained {r[0].mean():.2f} | score with exploration median {np.median(e[0]):.2f} mean {e[0].mean():.2f} at cap {e[2].mean():.3f} | greedy median {np.median(g[0]):.2f} at cap {g[2].mean():.3f} | training by sixth {l[:,19::20,0].mean(0).round(2)}",flush=True)

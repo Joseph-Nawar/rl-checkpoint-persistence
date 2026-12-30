@@ -1,0 +1,5 @@
+breakout logs runs  120 H=0.478 (sd 0.049) V=0.429
+breakout logs runs  240 H=0.441 (sd 0.027) V=0.466
+breakout logs runs  480 H=0.430 (sd 0.022) V=0.477
+breakout logs runs  600 H=0.427 (sd 0.000) V=0.480
+   full set: model forest F=0.91 V=0.48 H=0.43 [ 0.23, 0.77] meets criteria False

@@ -1,0 +1,4 @@
+seaquest  precise score only        F= 0.91 V= 0.44 [-0.04, 0.70] H= 0.47 [ 0.23, 0.89] model=ridge cvR2=0.46
+seaquest  precise score + curve     F= 0.91 V= 0.32 [-0.25, 0.61] H= 0.59 [ 0.31, 1.10] model=forest cvR2=0.48
+seaquest  precise score + all logs  F= 0.91 V= 0.37 [-0.22, 0.67] H= 0.54 [ 0.26, 1.09] model=boost cvR2=0.56
+   parents' precise score at 1/3: sd 0.16, mean 1.08; correlation with fate 0.75

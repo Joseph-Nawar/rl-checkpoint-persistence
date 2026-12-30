@@ -1,0 +1,6 @@
+keep best half at 1/3 | share of top-quarter runs lost (random=0.50) | later score of kept group relative to random=0, oracle=1
+snake     lost: current return 0.34 [ 0.00, 0.70], learned curve model 0.24 [ 0.00, 0.50], two trial copies 0.07 [ 0.00, 0.30] | gain: 0.41, 0.47, 0.76
+seaquest  lost: current return 0.25 [ 0.00, 0.50], learned curve model 0.25 [ 0.00, 0.50], two trial copies 0.02 [ 0.00, 0.20] | gain: 0.46, 0.47, 0.91
+lava      lost: current return 0.01 [ 0.00, 0.10], learned curve model 0.03 [ 0.00, 0.30], two trial copies 0.00 [ 0.00, 0.00] | gain: 0.92, 0.91, 0.98
+space     lost: current return 0.14 [ 0.00, 0.40], learned curve model 0.11 [ 0.00, 0.40], two trial copies 0.01 [ 0.00, 0.20] | gain: 0.75, 0.78, 0.94
+breakout  lost: current return 0.18 [ 0.00, 0.50], learned curve model 0.19 [ 0.00, 0.50], two trial copies 0.02 [ 0.00, 0.20] | gain: 0.76, 0.74, 0.94

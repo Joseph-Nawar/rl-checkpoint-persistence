@@ -1,0 +1,4 @@
+A only slowing: mean matched-progress estimate -0.000, false "keeps more spread" 0.025, false "less" 0.015
+C extra spread kept: estimate 0.052 detected 1.00
+slope interval covers its true centre 0.93
+B equal slopes in 4 games: false heterogeneity absolute 0.05 proportional 0.05 both 0.05

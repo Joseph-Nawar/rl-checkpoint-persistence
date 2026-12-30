@@ -1,0 +1,1 @@
+snake     hard    true F=0.50 H=0.00 | est F=0.49 H=0.34 | covers truth: H frozen 0.03, H with fitting 0.18, F 0.85 | rule supports: frozen 0.61, with fitting 0.45

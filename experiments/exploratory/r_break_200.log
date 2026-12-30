@@ -1,0 +1,14 @@
+Breakout-MinAtar trunks 64.6 s; final sorted [ 5.4  5.5  5.6  5.7  5.8  5.9  5.9  6.1  6.2  6.3  6.3  6.3  6.4  6.4
+  6.4  6.4  6.5  6.5  6.6  6.8  7.3 10.2 12.3 14.2]
+t=0/6 between=    -0.02 within=     1.78 evalnoise=   0.07 fixed= -0.01 r2_score= 0.06
+t=1/6 between=     1.10 within=     1.62 evalnoise=   0.11 fixed=  0.42 r2_score= 0.00
+t=2/6 between=     1.02 within=     1.02 evalnoise=   0.11 fixed=  0.53 r2_score= 0.00
+t=3/6 between=     1.31 within=     0.90 evalnoise=   0.10 fixed=  0.62 r2_score= 0.39
+t=4/6 between=     1.62 within=     1.21 evalnoise=   0.12 fixed=  0.60 r2_score= 0.68
+t=5/6 between=     2.56 within=     0.48 evalnoise=   0.15 fixed=  0.88 r2_score= 0.93
+swap t=4 actor          from-donor-of-part= 0.98 from-donor-of-rest=-0.16 mean=6.5 vs 6.5
+swap t=4 actor_weights  from-donor-of-part= 0.91 from-donor-of-rest=-0.05 mean=6.4 vs 6.5
+swap t=4 critic         from-donor-of-part= 0.03 from-donor-of-rest= 0.94 mean=6.5 vs 6.5
+swap t=4 adam           from-donor-of-part= 0.03 from-donor-of-rest= 0.87 mean=6.5 vs 6.5
+swap t=4 env            from-donor-of-part=-0.12 from-donor-of-rest= 1.14 mean=6.5 vs 6.5
+done 691.2

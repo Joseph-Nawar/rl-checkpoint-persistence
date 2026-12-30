@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. It is an independent report and has not been peer reviewed."
+title: "When Do Early Learning Advantages Persist? An Empirical Investigation of Reinforcement Learning Training Dynamics"
+type: software
+abstract: "Independent, non-peer-reviewed empirical study that branches partly trained reinforcement-learning agents to measure when differences between random seeds become fixed and how long they last. Includes code, raw scores, frozen protocols, an audit and all negative results."
+authors:
+  - family-names: Nawar
+    given-names: Joseph
+version: 1.0.0
+date-released: 2026-12-30
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/Joseph-Nawar/rl-checkpoint-persistence"
+keywords:
+  - reinforcement learning
+  - training dynamics
+  - PPO
+  - reproducibility
+  - random seeds

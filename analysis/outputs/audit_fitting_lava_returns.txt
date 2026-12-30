@@ -1,0 +1,1 @@
+lava        returns F=0.92 H=0.11 parents only [ 0.04, 0.23] | fitting sd 0.035 vs parent sd 0.051 | both [ 0.01, 0.25] V [ 0.64, 0.93] | lower>0.10 False | F>.4 & V<F/2 holds in 0.00 / with fitting 0.00 | H by model mean:1.02 ridge:0.63 knn:0.34 forest:0.10 boost:0.11 gp:0.20 | half-sample picks {'boost': 15, 'forest': 45}

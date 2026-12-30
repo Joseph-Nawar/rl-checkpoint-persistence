@@ -1,0 +1,5 @@
+## breakout.npz: parents 40, final mean 11.18 sd 3.56, eval se 0.44, total sd from copies 3.38
+breakout  t=1/3 returns   F= 0.91 [ 0.82, 0.96]  V= 0.39 [ 0.11, 0.56]  H= 0.52 [ 0.37, 0.75]  model=forest cvR2= 0.32  SUPPORTS=True
+breakout  t=1/3 all logs  F= 0.91 [ 0.82, 0.96]  V= 0.40 [ 0.14, 0.56]  H= 0.51 [ 0.37, 0.72]  model=forest cvR2= 0.29
+breakout  t=1/6 returns   F= 0.70 [ 0.54, 0.81]  V=-0.03 [-0.25, 0.02]  H= 0.73 [ 0.58, 0.95]  model=gp     cvR2= 0.00
+breakout  t=1/6 all logs  F= 0.70 [ 0.54, 0.81]  V=-0.12 [-0.40, 0.02]  H= 0.82 [ 0.62, 1.09]  model=knn    cvR2= 0.09

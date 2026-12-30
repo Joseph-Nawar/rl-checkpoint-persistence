@@ -1,0 +1,5 @@
+SpaceInvaders-MinAtar trunks 99.8 s; final sorted [31.5 33.2 33.6 34.  34.6 34.7 36.1 37.4 37.6 38.  38.2 39.4 39.4 43.1
+ 44.  46.9]
+t=1/6 between=     4.89 within=    10.50 evalnoise=  10.06 fixed=  0.92 r2_score= 0.00
+t=2/6 between=     4.30 within=    10.99 evalnoise=   9.98 fixed=  0.81 r2_score= 0.00
+done 863.8

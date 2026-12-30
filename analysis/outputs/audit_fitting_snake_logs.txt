@@ -1,0 +1,1 @@
+snake       logs F=0.52 H=0.33 parents only [ 0.25, 0.45] | fitting sd 0.080 vs parent sd 0.051 | both [ 0.17, 0.55] V [-0.04, 0.36] | lower>0.10 True | F>.4 & V<F/2 holds in 0.94 / with fitting 0.79 | H by model mean:0.52 ridge:0.30 knn:0.47 forest:0.31 boost:0.40 gp:0.33 | half-sample picks {'gp': 9, 'forest': 3, 'knn': 22, 'mean': 2, 'ridge': 21, 'boost': 3}

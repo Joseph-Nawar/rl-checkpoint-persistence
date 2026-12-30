@@ -1,0 +1,1 @@
+snake       returns F=0.52 H=0.43 parents only [ 0.31, 0.56] | fitting sd 0.050 vs parent sd 0.065 | both [ 0.27, 0.59] V [-0.04, 0.21] | lower>0.10 True | F>.4 & V<F/2 holds in 0.97 / with fitting 0.97 | H by model mean:0.52 ridge:0.43 knn:0.44 forest:0.31 boost:0.36 gp:0.42 | half-sample picks {'ridge': 25, 'knn': 19, 'forest': 9, 'boost': 1, 'gp': 1, 'mean': 5}

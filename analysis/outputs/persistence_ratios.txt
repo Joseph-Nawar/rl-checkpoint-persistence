@@ -1,0 +1,6 @@
+breakout_const  F ratio 0.41 [ 0.01, 0.93] spread ratio 0.66 [ 0.13, 1.18] -> partly | resamples: persists 0.31 fades 0.08 partly 0.61
+breakout_low    F ratio 0.81 [ 0.58, 1.11] spread ratio 1.15 [ 0.85, 1.75] -> persists | resamples: persists 0.99 fades 0.00 partly 0.01
+breakout_decay  F ratio 0.86 [ 0.68, 1.12] spread ratio 1.56 [ 1.23, 2.00] -> persists | resamples: persists 1.00 fades 0.00 partly 0.00
+lava_const      F ratio 0.55 [ 0.14, 0.95] spread ratio 0.53 [ 0.21, 0.79] -> persists | resamples: persists 0.47 fades 0.16 partly 0.38
+lava_decay      F ratio 0.68 [ 0.43, 0.88] spread ratio 0.75 [ 0.53, 0.90] -> persists | resamples: persists 0.92 fades 0.00 partly 0.08
+seaquest_const  F ratio 0.80 [ 0.57, 0.96] spread ratio 1.49 [ 1.15, 2.21] -> persists | resamples: persists 0.99 fades 0.00 partly 0.01

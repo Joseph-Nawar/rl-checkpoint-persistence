@@ -1,0 +1,12 @@
+swap breakout  actor weights        part 0.93+-0.13 rest 0.05+-0.13
+swap breakout  actor weights+Adam   part 0.98+-0.12 rest -0.11+-0.19
+swap breakout  critic weights+Adam  part -0.02+-0.13 rest 0.92+-0.13
+swap seaquest  actor weights        part 1.01+-0.18 rest -0.03+-0.17
+swap seaquest  actor weights+Adam   part 0.94+-0.12 rest -0.11+-0.11
+swap seaquest  critic weights+Adam  part 0.02+-0.15 rest 1.04+-0.17
+persistence design, true F 0.28 95% interval covers 0.885
+persistence design, true F 0.46 95% interval covers 0.8975
+persistence design, true F 0.74 95% interval covers 0.9025
+persistence design, true F 0.92 95% interval covers 0.9275
+dq_snake training return, last 5 updates 0.4 by sixth of training [0.45 0.44 0.47 0.49 0.39 0.34] greedy evaluation 0.1
+dq_breakout training return, last 5 updates 8.73 by sixth of training [4.27 6.12 6.87 7.63 8.27 8.82] greedy evaluation 9.9

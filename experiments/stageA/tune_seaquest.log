@@ -1,0 +1,8 @@
+minatar-seaquest LR=0.0001 GR=1 | 87s | untrained 0.08 | score with exploration median 0.59 mean 0.62 at cap 0.000 | greedy median 0.60 at cap 0.000 | training by sixth [0.6  0.68 0.6  0.59 0.65 0.64]
+minatar-seaquest LR=0.00025 GR=1 | 86s | untrained 0.08 | score with exploration median 0.77 mean 0.76 at cap 0.000 | greedy median 0.74 at cap 0.000 | training by sixth [0.58 0.69 0.64 0.63 0.68 0.74]
+minatar-seaquest LR=0.0005 GR=1 | 87s | untrained 0.08 | score with exploration median 1.17 mean 1.36 at cap 0.000 | greedy median 1.16 at cap 0.000 | training by sixth [0.53 0.73 0.79 1.03 1.09 1.45]
+minatar-seaquest LR=0.001 GR=1 | 87s | untrained 0.08 | score with exploration median 0.86 mean 0.91 at cap 0.000 | greedy median 0.86 at cap 0.000 | training by sixth [0.41 0.44 0.56 0.58 0.75 0.95]
+minatar-seaquest LR=0.0001 GR=2 | 113s | untrained 0.08 | score with exploration median 0.63 mean 0.66 at cap 0.000 | greedy median 0.61 at cap 0.000 | training by sixth [0.69 0.57 0.69 0.64 0.65 0.61]
+minatar-seaquest LR=0.00025 GR=2 | 114s | untrained 0.08 | score with exploration median 1.72 mean 1.84 at cap 0.000 | greedy median 1.86 at cap 0.000 | training by sixth [0.61 0.77 0.92 1.45 1.58 2.05]
+minatar-seaquest LR=0.0005 GR=2 | 118s | untrained 0.08 | score with exploration median 2.32 mean 2.34 at cap 0.000 | greedy median 2.42 at cap 0.001 | training by sixth [0.62 0.69 1.15 1.6  2.2  2.29]
+minatar-seaquest LR=0.001 GR=2 | 121s | untrained 0.08 | score with exploration median 1.05 mean 0.96 at cap 0.000 | greedy median 1.12 at cap 0.000 | training by sixth [0.37 0.38 0.5  0.65 0.95 1.  ]

@@ -1,0 +1,13 @@
+##
+  snake
+  matched lower bound over 6 bootstrap seeds: [0.006  0.0031 0.0032 0.0034 0.0042 0.0058]  P(boot<=0)=0.0165
+  level 0.4 of the way (2.88): -0.024 [-0.087,0.050]
+  level 0.6 of the way (3.65): 0.002 [-0.075,0.103]
+  level 0.8 of the way (4.42): 0.043 [-0.037,0.139]
+  level 0.9 of the way (4.81): 0.063 [-0.012,0.173]
+  level 1.0 of the way (5.19): 0.080 [0.003,0.181]
+  two copies only: [np.float64(0.07), np.float64(0.049), np.float64(0.167)]
+  under equal true spread: mean estimate +0.0015, false positive rate 0.043 (nominal .025); P(estimate>=observed)=0.040
+  updates to reach matched level: full 265, quarter 320
+  full: observed slope 4.26; "ahead in time" predicts 1.49 (cubic), 1.56 (differences)
+  quarter: observed slope 3.17; "ahead in time" predicts 2.24 (cubic), 1.82 (differences)

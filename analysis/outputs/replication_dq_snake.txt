@@ -1,0 +1,5 @@
+## dq_snake.npz: parents 40, final mean 0.10 sd 0.03, eval se nan, total sd from copies 0.03
+dq_snake  t=1/3 returns   F= 0.22 [-0.17, 0.68]  V= 0.02 [-0.10, 0.03]  H= 0.20 [-0.16, 0.68]  model=mean   cvR2= 0.00  SUPPORTS=False
+dq_snake  t=1/3 all logs  F= 0.22 [-0.17, 0.68]  V=-0.12 [-0.82, 0.19]  H= 0.34 [-0.09, 1.22]  model=knn    cvR2= 0.02
+dq_snake  t=1/6 returns   F=  nan [  nan,  nan]  V=  nan [  nan,  nan]  H=  nan [  nan,  nan]  model=mean   cvR2= 0.00
+dq_snake  t=1/6 all logs  F=  nan [  nan,  nan]  V=  nan [  nan,  nan]  H=  nan [  nan,  nan]  model=knn    cvR2= 0.04

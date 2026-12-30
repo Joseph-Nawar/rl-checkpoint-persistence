@@ -1,0 +1,4 @@
+Breakout-MinAtar trunks 67.2 s; final sorted [ 8.9  9.3 10.2 11.2 12.  12.2 12.7 12.9 14.  14.4 16.9 17.8]
+t=1/6 between=     4.34 within=     2.79 evalnoise=   0.90 fixed=  0.70 r2_score= 0.08
+t=2/6 between=     7.60 within=     2.44 evalnoise=   1.03 fixed=  0.84 r2_score= 0.60
+done 520.1

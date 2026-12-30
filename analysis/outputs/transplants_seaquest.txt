@@ -1,0 +1,6 @@
+## seaquest reliability of donor fates 0.96
+  actor weights          donor of part  1.01 [ 0.91, 1.13]  donor of rest -0.03 [-0.16, 0.08]  mean 2.29 (intact 2.31)
+  actor weights+Adam     donor of part  0.94 [ 0.84, 1.02]  donor of rest -0.11 [-0.19,-0.04]  mean 2.29 (intact 2.31)
+  actor Adam only        donor of part  0.03 [-0.13, 0.14]  donor of rest  1.05 [ 0.94, 1.16]  mean 2.40 (intact 2.31)
+  critic weights+Adam    donor of part  0.02 [-0.06, 0.14]  donor of rest  1.04 [ 0.88, 1.14]  mean 2.30 (intact 2.31)
+  game state only        donor of part -0.00 [-0.11, 0.08]  donor of rest  1.02 [ 0.92, 1.12]  mean 2.35 (intact 2.31)
