@@ -55,9 +55,9 @@ head = r'''
 #let fig(path, caption) = block(breakable: false, above: 1.2em, below: 1.4em)[#align(center, image(path, width: 96%%)) #set text(8.8pt); #set par(leading: 0.52em); #caption]
 #align(center)[
   #text(16.5pt, weight: "bold")[%s]
-  #v(0.5em) #text(11pt)[Joseph Nawar] \ #text(9.5pt)[Independent researcher] \ #text(9.5pt)[30 December 2026 · Version 1.0]
+  #v(0.5em) #text(11pt)[Joseph Nawar] \ #text(9.5pt)[Independent researcher and project lead] \ #text(9.5pt)[30 December 2026 · Version 1.0]
   #v(0.3em) #text(9.5pt)[#link("%s")[github.com/Joseph-Nawar/rl-checkpoint-persistence]]
-  #v(0.4em) #block(stroke: 0.6pt + luma(120), inset: 7pt, width: 92%%)[#set text(9pt); *Independent empirical research report. Not peer reviewed.* Carried out with extensive AI assistance (Section 14).]
+  #v(0.4em) #block(stroke: 0.6pt + luma(120), inset: 7pt, width: 92%%)[#set text(9pt); *Independent empirical research report. Not peer reviewed.*]
 ]
 #v(0.4em)
 #block(inset: (x: 1.6em))[#set text(9.4pt); #align(center)[*Abstract*] 

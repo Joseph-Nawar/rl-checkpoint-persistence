@@ -1,6 +1,6 @@
 # Protocols and historical records
 
-These are the working documents of the study, **kept exactly as written**, including statements that were later corrected. "I" refers to the AI assistant that drafted them. For the consolidated and checked account, read the [report](../report/report.md).
+These are the working documents of the study, **kept exactly as written**, including statements that were later corrected. They were drafted with AI assistance, and "I" refers to the drafting assistant. For the consolidated and checked account, read the [report](../report/report.md).
 
 | Order | Document | What it is | Status |
 |---|---|---|---|

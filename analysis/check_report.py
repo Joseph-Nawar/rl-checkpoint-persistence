@@ -62,7 +62,7 @@ PROSE = [
     (readme, 'Space Invaders passed in only {} of {} repeats', [sum(x > 0 for x in S['space']), len(S['space'])]),
     (report, 'it passed in {} of 20 repeats, and Snake in {} of 20', [sum(x > 0 for x in S[g]) for g in ('space', 'snake')]),
     (report, 'The lower limit for Space Invaders was {}.', [f(C['space', 'matched_progress'][1], 4)]),
-    (readme, 'rested on a margin of {}.', [f(C['space', 'matched_progress'][1], 4)]),
+    (readme, 'rested on a margin of {},', [f(C['space', 'matched_progress'][1], 4)]),
     (report, '$F$ rose from {} at the start to {} at two thirds', [kill(small, 0).group(1), kill(small, 4).group(1)]),
     (report, 'A tuned version gave {} at one sixth of training and {} at one third', [kill(tuned, 1).group(1), kill(tuned, 2).group(1)]),
     (report, '| Start, weights only | {} [{}, {}] |', start[0]),

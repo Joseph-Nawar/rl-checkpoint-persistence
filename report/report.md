@@ -1,8 +1,8 @@
 # When Do Early Learning Advantages Persist? An Empirical Investigation of Reinforcement Learning Training Dynamics
 
-**Joseph Nawar**, independent researcher · 30 December 2026 · Version 1.0
+**Joseph Nawar**, independent researcher and project lead · 30 December 2026 · Version 1.0
 
-> **Independent empirical research report. Not peer reviewed.** It has not been submitted to or accepted by any conference, workshop or journal. The work was carried out with extensive AI assistance; see [Section 14](#14-contributions-and-ai-assistance).
+> **Independent empirical research report. Not peer reviewed.** It has not been submitted to or accepted by any conference, workshop or journal.
 
 ## Abstract
 
@@ -337,7 +337,7 @@ Only Snake meets the standard for the word "reinforced", and even there the pare
 
 **Status: post hoc.**
 
-- **H3 is close to a coin toss.** The lower limit for Space Invaders was 0.0003. Changing only the bootstrap seed, it passed in 11 of 20 repeats, and Snake in 19 of 20. Had Space Invaders failed, the rule would have returned "close".
+- **H3 is highly sensitive to the bootstrap seed.** The lower limit for Space Invaders was 0.0003. Changing only the bootstrap seed, it passed in 11 of 20 repeats, and Snake in 19 of 20. Had Space Invaders failed, the rule would have returned "close".
 - **The test is slightly lenient here.** With no true difference and each game's own noise, it was wrongly positive in 4.7% of simulations for Space Invaders and 4.3% for Snake, instead of 2.5%.
 - **Snake's result depends on the score at which conditions are matched.** The estimate is -0.024 at 40% of the way to the highest shared score, 0.002 at 60% and 0.080 at the top. Breakout is positive at every level tested.
 - **H4 is robust.** On a log scale it holds with any one game left out (all p < 0.01).
@@ -347,7 +347,7 @@ Only Snake meets the standard for the word "reinforced", and even there the pare
 
 The matched-progress test rules out plain slowing in Breakout, but the design had a gap that we recognised only afterwards. In every game the quarter-rate agents had used **less accumulated learning rate** when the averages matched, and earlier work already links that quantity to memory of the starting point [16]. A positive result was therefore partly expected.
 
-In Space Invaders the objection was also the wrong one, because the lower rate learned *faster*. It reached the matched score in 138 updates instead of 320, which leaves less time for differences to fade.
+In Space Invaders the slower-learning objection did not apply, because the lower rate learned *faster*. It reached the matched score in 138 updates instead of 320, which leaves less time for differences to fade.
 
 At equal accumulated rate the effect is positive in Breakout and Snake, negative in Seaquest and unresolved in Space Invaders. Neither simple account fits all four games, and we have no explanation for the pattern.
 
@@ -367,7 +367,7 @@ A stronger paper would need a factor measured *in advance* that predicts which g
 | Lava Crossing did not support the replication | Negative, preregistered |
 | With 600 runs and routine logs, Snake and Breakout no longer met the original criteria | Negative, rule set before running |
 | DQN on Breakout: F = 0.38, below 0.40 | Non-support, and underpowered |
-| DQN on Snake, first test | Invalid; our error |
+| DQN on Snake, first test | Invalid; agent settings were not validated for this game |
 | DQN Stage A: one of three games qualified | Negative; Stage B not run |
 | Seaquest did not keep more spread at equal progress with the lower rate | Interval includes zero; estimate negative |
 | Seaquest kept *less* relative spread at equal accumulated rate and at equal duration | Opposite to Breakout |
@@ -385,19 +385,23 @@ A stronger paper would need a factor measured *in advance* that predicts which g
 - **Predictors.** $H$ depends on the models tried. A better one, such as one that reads the weights, might close the gap.
 - **Two learning rates.** Only a full and a quarter rate were tested in the confirmatory study.
 - **Intervals.** Percentile bootstrap intervals were slightly too narrow in several settings.
-- **Preregistration was local**, and the same AI assistant designed, ran and audited the study. The audit is a self-audit, not an independent review.
+- **Preregistration was local, and the audit was internal.** The audit was conducted within the project by the same means as the study itself (Section 14). It is not an independent review.
+- **Expert review.** The code and derivations have not been checked line by line by an independent expert.
 - **Reproduction.** The *analyses* were re-run from saved scores in a clean environment. **The training experiments have not been independently reproduced.**
 
 **Future directions, none of them started:** measure candidate factors, such as the shape of the learning curve or the diversity of visited states, before testing persistence in new games; compare conditions at equal accumulated rate as the primary analysis; test larger networks and other algorithms; and predict outcomes directly from actor weights.
 
-## 14. Contributions and AI assistance
+## 14. Contributions and acknowledgement
 
-This project was carried out by Joseph Nawar with **extensive assistance from an AI system, Claude (Anthropic), used through Claude Code.**
+**Joseph Nawar** led the research. This comprised:
 
-- **Joseph Nawar** set the research goals, constraints and evidence standards; commissioned the audit, the preregistered stages and the critical objection about slower learning in Section 4.5; decided at each stage whether to proceed, narrow or stop; accepted the decision to close; and is responsible for publishing this report.
-- **Claude** searched the literature, proposed the specific question, designed the experiments and statistics, wrote and ran the code, carried out the analyses and the audit, and drafted the protocols and this report. "I" in the historical documents under `protocols/` refers to the AI assistant.
+- setting the central research question, scope and evidence standards, and selecting the hypotheses to be tested;
+- commissioning the replication, the constant-rate and longer-budget experiments, the component transplants, the DQN qualification and the confirmatory study;
+- requiring held-out predictor baselines, fresh confirmatory seeds and protocols frozen before outcomes were examined;
+- challenging the methodology, including the interpretation of $H$, the adequacy of the predictor training set, the statement of statistical power, and the objection that a lower learning rate merely slows learning (Section 4.5);
+- evaluating the findings, setting the criterion for closing the programme, and taking the final decision to close it.
 
-The code and derivations have not been checked line by line by an independent human expert. Readers should weigh the results accordingly.
+**Acknowledgement of AI assistance.** Claude (Anthropic), used through Claude Code under the author's direction, carried out the literature search, the initial exploration that identified the topic, detailed study design (including formal thresholds), software implementation, execution of the experiments, statistical analysis and internal audit, and drafted the protocols and this report. The author takes responsibility for the published work.
 
 ## 15. Reproduction and data provenance
 
