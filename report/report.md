@@ -69,7 +69,7 @@ $$Y_{ij} = \mu + a_i + c_{ij} + e_{ij},$$
 
 where $a_i$ is the parent effect, $c_{ij}$ is chance after copying and $e_{ij}$ is evaluation noise. With $\bar Y_i$ the mean over the copies of parent $i$,
 
-$$w = \frac{1}{N}\sum_{i} \frac{1}{M-1}\sum_{j}(Y_{ij}-\bar Y_i)^2, \qquad b = \operatorname{Var}_i(\bar Y_i) - \frac{w}{M}, \qquad e = \frac{1}{NM}\sum_{i,j} V_{ij}.$$
+$$w = \frac{1}{N}\sum_{i} \frac{1}{M-1}\sum_{j}(Y_{ij}-\bar Y_i)^2, \qquad b = \mathrm{Var}_i(\bar Y_i) - \frac{w}{M}, \qquad e = \frac{1}{NM}\sum_{i,j} V_{ij}.$$
 
 The total variance without evaluation noise is $T = b + w - e$, and the **fixed share** is
 
